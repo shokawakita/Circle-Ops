@@ -37,12 +37,14 @@ Flow で「画像から動画」「素材（参照画像）を使う」機能が
 
 | 記号 | 見た目の文（プロンプトに貼る） |
 |---|---|
-| HOST | `the host, a cheerful Japanese man in his early 30s with short black hair and a big smile, wearing a bright orange hoodie and a lanyard staff badge` |
+| HOST | `the host, a cheerful Japanese man in his late 20s with short black hair, thin round silver metal-frame glasses and a big smile, wearing a plain white T-shirt under an open gray zip-up hoodie, black shorts, and a black lanyard staff badge` |
 | NEWBIE | `a slightly shy Japanese woman in her late 20s with shoulder-length brown hair, wearing a beige knit cardigan over a white shirt` |
 | POKER | `a Japanese man in his mid 30s with black-rimmed glasses and a neat side part, wearing a navy button-up shirt` |
 | RULE | `a serious Japanese woman in her 30s with a short bob haircut, wearing a gray sweatshirt` |
 
-※ HOST の見た目は仮です（README の確認事項 4）。決まったら差し替えます。
+※ HOST の見た目は確定（20代後半の男性・メガネあり・白Tシャツ＋グレーのパーカー＋黒の半ズボン）。
+※ POKER も黒縁メガネなので、HOST は「細い丸型の銀縁メガネ」にして見分けやすくしている。
+※ 主催者だと分かるように黒いストラップのスタッフ名札を付けている。不要なら `and a black lanyard staff badge` を消す。
 
 ### キャラクター静止画のプロンプト（1日目に作る）
 
